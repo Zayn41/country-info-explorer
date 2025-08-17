@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>🌍 Country Info Explorer</title>
+</head>
+<body>
+    <div class="container">
+        <div class="main-container">
+            <h1>🌍 Country Info Explorer</h1>
+
+            <form class="search-form" id="search-form">
+                <div class="search-box">
+                    <div class="input-box">
+                        <input type="text" id="user-input" placeholder="Where do you want to Explore?" value required />
+                    </div>
+                    <button type="submit" class="search-btn" id="search-btn" disabled>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span class="btn-text">Search</span>
+                    </button>
+                </div>
+            </form>
+
+            <div class="loader-box" id="loader-box">
+                <span class="loader-text">Searching</span>
+                <div class="loader">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+
+            <div class="result-container" id="result-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
